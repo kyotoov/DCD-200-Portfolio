@@ -11,7 +11,7 @@ of difficult though considering I was trying to get basketball sounds. Take a li
 
 ## Short Digital Video
 
-The 3rd project we had to do was make a short video representing change, for my video I chose to show how my location changes throughout the day from picking my outfit to go to class, getting breakfast and going to the gym to play basketball.
+The 3rd project we had to do was make a short video representing change, for my video I chose to show how my location changes throughout the day from picking my outfit to go to class, getting breakfast and going to the gym to play basketball, but on the technical side I honestly feel as if this project and the Soundscape projects were the easiest, I already have a history of making videos and experimenting with sound.
 check out the video here: https://youtu.be/TL2qukBXlyw
 
 ## Circuit Project
