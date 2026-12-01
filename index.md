@@ -1,5 +1,6 @@
 # My DCD 200 Portfolio
 
+Welcome, in this repository I will be covering and explaining all of the projects I completed during the fall semester in DCD 200.
 
 ## Markdown
 Markdown was the first ever project we did in DCD 200, the repository was very simple and straight-forward to create, here's my repository link: https://github.com/kyotoov/dcd-200/blob/main/index.md?plain=1
