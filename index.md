@@ -4,16 +4,21 @@ Welcome, in this repository I will be covering and explaining all of the project
 
 ## Markdown
 Markdown was the first ever project we did in DCD 200, the repository was very simple and straight-forward to create, here's my repository link: https://github.com/kyotoov/dcd-200/blob/main/index.md?plain=1
+<img width="1200" height="675" alt="markdown logo" src="https://github.com/user-attachments/assets/9c6d0a21-afb3-473b-9b43-3fe2627f39a6" />
+
 
 ## SoundScape
 
 The second project we completed in DCD 200 was the soundsscapes project, we used actual recorders for this project and I actually really liked it, getting the sounds for my topic was kind
 of difficult though considering I was trying to get basketball sounds. Take a listen to my soundscape and become immersed with this link! https://soundcloud.com/jaythabomba/soundscapes-dcd-200_mixdown
+<img width="1300" height="757" alt="soundscape" src="https://github.com/user-attachments/assets/da79104e-b809-4eb3-885d-b0bdf896b606" />
+
 
 ## Short Digital Video
 
 The 3rd project we had to do was make a short video representing change, for my video I chose to show how my location changes throughout the day from picking my outfit to go to class, getting breakfast and going to the gym to play basketball, but on the technical side I honestly feel as if this project and the Soundscape projects were the easiest, I already have a history of making videos and experimenting with sound.
 check out the video here: https://youtu.be/TL2qukBXlyw
+
 
 ## Circuit Project
 
