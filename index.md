@@ -33,4 +33,4 @@ to be a simon says game, but we had to make changes, so I changed the led colors
 
 ## Conclusion
 
-Throughout this semester I feel as If this class was very close to my interests, I was always interested in apps like Premire, Photoshop, etc for my videos but Adobe charges for a subscription, this class made that possible and Dr. Eapen even showed me how to use the softwares. But the circuit board, Illustrator, and Audition are apps I maybe would have never used if it wasn't for this class, I'm very grateful that I took this class.
+Throughout this semester I really enjoyed this class, I feel as If this class was very close to my interests, I was always interested in apps like Premire, Photoshop, etc for my videos but Adobe charges for a subscription, this class made that possible and Dr. Eapen even showed me how to use the softwares. But the circuit board, Illustrator, and Audition are apps I maybe would have never used if it wasn't for this class, I'm very grateful that I took this class.
