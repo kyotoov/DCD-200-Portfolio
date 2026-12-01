@@ -18,3 +18,5 @@ check out the video here: https://youtu.be/TL2qukBXlyw
 
 For our Fourth and Final Project we used circuit boards, up until this point I had never modified a circuit board but after getting into it it was pretty simple, I altered my circuit board
 to be a simon says game, but we had to make changes, so I changed the led colors of the zones on my simon says game, added an easy and hard mode, and changed the sounds it makes when selecting a certain area.
+<img width="1402" height="391" alt="image" src="https://github.com/user-attachments/assets/130384b9-0412-485a-8b0c-6245956cfd92" />
+
