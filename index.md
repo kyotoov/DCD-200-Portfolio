@@ -3,7 +3,7 @@
 Welcome, in this repository I will be covering and explaining all of the projects I completed during the fall semester in DCD 200.
 
 ## Markdown
-Markdown was the first ever project we did in DCD 200, the repository was very simple and straight-forward to create, here's my repository link: https://github.com/kyotoov/dcd-200/blob/main/index.md?plain=1
+Markdown was the first ever project we did in DCD 200, the repository was very simple and straight-forward to create, in this repository I answer a couple of questions about the history of Markdown and it's creator. Here's my repository link: https://github.com/kyotoov/dcd-200/blob/main/index.md?plain=1
 
 <img width="1200" height="675" alt="markdown logo" src="https://github.com/user-attachments/assets/9c6d0a21-afb3-473b-9b43-3fe2627f39a6" />
 
