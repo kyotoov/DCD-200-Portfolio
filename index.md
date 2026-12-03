@@ -10,7 +10,7 @@ Markdown was the first ever project we did in DCD 200, the repository was very s
 
 ## SoundScape
 
-The second project we completed in DCD 200 was the soundsscapes project, we used actual recorders for this project and I actually really liked it, getting the sounds for my topic was kind
+The second project we completed in DCD 200 was the sounds scapes project, we used actual recorders for this project and I actually really liked it, getting the sounds for my topic was kind
 of difficult though considering I was trying to get basketball sounds. Take a listen to my soundscape and become immersed with this link! https://soundcloud.com/jaythabomba/soundscapes-dcd-200_mixdown
 
 <img width="1300" height="757" alt="soundscape" src="https://github.com/user-attachments/assets/da79104e-b809-4eb3-885d-b0bdf896b606" />
